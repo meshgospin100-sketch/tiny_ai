@@ -1,0 +1,7 @@
+hello i am your phone agent
+i am ready to help you
+your phone is running python in termux
+i learn every word from scratch
+hello how can i help you today
+you are building an ai model on your phone
+i remember context to guess the next word
